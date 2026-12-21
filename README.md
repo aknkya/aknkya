@@ -1,3 +1,4 @@
+<h1 align="center">Hi, I'm aknkya 👋</h1>
 <h3 align="center">DevOps & Software Engineer</h3>
 
 <p align="center">
@@ -59,7 +60,6 @@ I build backend services with <b>Java & Spring Boot</b> and ship them to product
 | [spring-boot-microservices](https://github.com/aknkya/spring-boot-microservices) | 3 Spring Boot microservices (order, payment, notification) with tests, Dockerfiles, Helm charts and a multi-stage CI/CD pipeline | Java 17, Spring Boot 3, Docker, GitHub Actions, Jenkins |
 | [microservices-helm-repo](https://github.com/aknkya/microservices-helm-repo) | GitOps deployment repo: Helm charts, Argo CD app-of-apps and one-command deploy scripts for Kubernetes / OpenShift | Helm, Argo CD, OpenShift, Bash, PowerShell |
 | [TargetingGame](https://github.com/aknkya/TargetingGame) | *Sudoku Master — Paper Edition*: a polished 9x9 Sudoku for desktop & Android | Java 21, libGDX, Box2D |
-| [badly-explained-movies](https://github.com/aknkya/badly-explained-movies) | Guess the movie from absurd plot summaries through a 5-step clue chain | JavaScript |
 
 ---
 
